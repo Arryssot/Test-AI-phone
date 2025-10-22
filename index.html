@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>iPhone 4S 复古版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="phone-container">
+        <div class="phone-frame">
+            <div class="screen">
+                <!-- 锁屏界面 -->
+                <div class="lock-screen" id="lockScreen">
+                    <div class="lock-time">9:41</div>
+                    <div class="lock-date">10月22日 星期三</div>
+                    <div class="slide-to-unlock">
+                        <div class="slider" id="slider">
+                            <div class="slider-arrow"></div>
+                        </div>
+                        <span class="unlock-text">滑动来解锁</span>
+                    </div>
+                </div>
+
+                <!-- 主屏幕 -->
+                <div class="home-screen">
+                    <div class="status-bar">
+                        <div class="left-status">
+                            <div class="signal-icon">
+                                <div class="signal-bar"></div>
+                                <div class="signal-bar"></div>
+                                <div class="signal-bar"></div>
+                                <div class="signal-bar"></div>
+                                <div class="signal-bar"></div>
+                            </div>
+                            <span class="carrier">中国移动</span>
+                        </div>
+                        <span class="time">9:41</span>
+                        <div class="battery-icon">
+                            <div class="battery-level"></div>
+                            <div class="battery-tip"></div>
+                            <div class="battery-percentage" id="battery-percentage">70%</div>
+                        </div>
+                    </div>
+                    
+                    <div class="app-grid">
+                        <div class="app-icon" data-app="wechat">
+                            <div class="icon-wechat"></div>
+                            <span>微信</span>
+                        </div>
+                        
+                        <div class="app-icon" data-app="settings">
+                            <div class="icon-settings"></div>
+                            <span>设置</span>
+                        </div>
+                        
+                        <div class="app-icon" data-app="taobao">
+                            <div class="icon-taobao"></div>
+                            <span>淘宝</span>
+                        </div>
+                        
+                        <div class="app-icon" data-app="eleme">
+                            <div class="icon-eleme"></div>
+                            <span>饿了么</span>
+                        </div>
+                        
+                        <div class="app-icon" data-app="weibo">
+                            <div class="icon-weibo"></div>
+                            <span>微博</span>
+                        </div>
+                        
+                        <div class="app-icon" data-app="story">
+                            <div class="icon-story"></div>
+                            <span>剧情书</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ========== 新增：设置页面 ========== -->
+                <div class="settings-page" id="settingsPage">
+                    <div class="settings-header">
+                        <button class="back-button" id="backToHome">← 设置</button>
+                    </div>
+                    <div class="settings-list">
+                        <div class="settings-item" id="wallpaperSetting">
+                            <span>壁纸</span>
+                            <span class="arrow">›</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ========== 新增：壁纸页面 ========== -->
+                <div class="wallpaper-page" id="wallpaperPage">
+                    <div class="settings-header">
+                        <button class="back-button" id="backToSettings">← 壁纸</button>
+                    </div>
+                    <div class="wallpaper-content">
+                        <div class="preview-box">
+                            <p>当前壁纸</p>
+                            <div class="preview-image" id="previewImage"></div>
+                        </div>
+                        
+                        <input type="file" id="wallpaperInput" accept="image/*" style="display: none;">
+                        
+                        <button class="upload-btn" id="uploadBtn">
+                            📷 选择照片
+                        </button>
+                        
+                        <button class="apply-btn" id="applyBtn">
+                            应用壁纸
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="home-button"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
